@@ -1,5 +1,6 @@
 import { parseEzopenUrl, switchEzopenUrl, type EzopenURL, type SwitchEzpoenOptions, type EzopenType, type EzopenRecType, type EzopenDefinition } from './ezopenUrl';
 import { isHttp } from './isHttp';
+import { isEzvizUrl, isEzvizLiveUrl, isEzvizPlaybackUrl } from './isEzviz';
 import { isMobile, isRealMobile } from './isMobile';
 import { getQuery } from './query';
 import { pick } from './pick';
@@ -7,4 +8,5 @@ import { getStaticPath } from './getStaticPath';
 import { addVc, getQueryVC } from './addVc';
 import { isEmpty, objectIsNull } from './null';
 import DateTime, { type DateLike, type DateUnit } from './datetime';
-export { parseEzopenUrl, switchEzopenUrl, type EzopenURL, type SwitchEzpoenOptions, type EzopenType, type EzopenRecType, type EzopenDefinition, type DateLike, type DateUnit, isHttp, isMobile, isRealMobile, getQuery, pick, getStaticPath, addVc, getQueryVC, isEmpty, objectIsNull, DateTime, };
+import { isMicrophoneSupported, checkMicrophoneSupport, getMicrophoneCapabilities, type MicrophonePermissionState, type MicrophoneDeviceState, type MicrophoneUnavailableReason, type MicrophoneCapabilities, type CheckMicrophoneSupportOptions, type MicrophoneSupportResult } from './microphone';
+export { parseEzopenUrl, switchEzopenUrl, type EzopenURL, type SwitchEzpoenOptions, type EzopenType, type EzopenRecType, type EzopenDefinition, type DateLike, type DateUnit, isHttp, isEzvizUrl, isEzvizLiveUrl, isEzvizPlaybackUrl, isMobile, isRealMobile, getQuery, pick, getStaticPath, addVc, getQueryVC, isEmpty, objectIsNull, DateTime, isMicrophoneSupported, checkMicrophoneSupport, getMicrophoneCapabilities, type MicrophonePermissionState, type MicrophoneDeviceState, type MicrophoneUnavailableReason, type MicrophoneCapabilities, type CheckMicrophoneSupportOptions, type MicrophoneSupportResult, };
