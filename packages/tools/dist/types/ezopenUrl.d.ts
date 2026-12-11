@@ -60,16 +60,28 @@ export interface SwitchEzpoenOptions {
     validateCode?: string;
 }
 /**
- * exopen 协议播放地址切换(search 中值为空会覆盖url中的值并移除这个参数)
- * @param {string} url exopen 协议播放地址
- * @param {SwitchEzpoenOptions} options
- * @returns {string}
+ * ezopen 协议播放地址切换。
+ *
+ * @remarks
+ * - 不传 `type` / `recType` / `definition` / `channelNo` / `deviceSerial` 时沿用地址中解析出的值
+ * - `search` 会与地址中原有的查询串合并，同名参数以 `options.search` 为准；值为空表示移除该参数
+ * - `validateCode` 传空串表示移除验证码，不传则保留；验证码可能包含 `@`、`/`、`?` 等特殊字符，
+ *   这里原样写入，{@link parseEzopenUrl} 能再解析回来
+ * - `definition` 为 `hd` 时写入 `.hd` 段，直播与回放都适用（`1.hd.live`、`1.hd.cloud.rec`），
+ *   顺序为 `.hd` 在 `.cloud` / `.local` 之前
+ * - 非 ezopen 协议或解析不出必要字段的地址原样返回，不会拼出 `undefined` 片段
+ *
+ * @param url - ezopen 协议播放地址
+ * @param options - 切换配置
+ * @returns 切换后的地址；不符合 ezopen 格式时返回原地址
  *
  * @example
  * ```ts
- *   switchEzopenUrl('ezopen://open.ys7.com/C11633138/1.hd.live?a=1', {type: 'rec',recType: 'cloud',search: 'b=23&c=123423&a=00000&c=你好啊',definition: 'hd'}) // -> ezopen://open.ys7.com/C11633138/1.cloud.rec?a=00000&b=23&c=%E4%BD%A0%E5%A5%BD%E5%95%8A
+ *   switchEzopenUrl('ezopen://open.ys7.com/C11633138/1.hd.live?a=1', {type: 'rec',recType: 'cloud',search: 'b=23&c=123423&a=00000&c=你好啊',definition: 'hd'}) // -> ezopen://open.ys7.com/C11633138/1.hd.cloud.rec?a=00000&b=23&c=%E4%BD%A0%E5%A5%BD%E5%95%8A
  *
  *   switchEzopenUrl('ezopen://open.ys7.com/C11633138/1.hd.live', {type: 'live',recType: 'cloud',search: 'b=23&c=123423', definition: 'sd'}) // -> ezopen://open.ys7.com/C11633138/1.live?b=23&c=123423
  * ```
+ *
+ * @since 2.0.13
  */
 export declare function switchEzopenUrl(url: string, options?: SwitchEzpoenOptions): string;
