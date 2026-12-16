@@ -1,5 +1,5 @@
 /*
-* @ezuikit/utils-tools v2.0.13
+* @ezuikit/utils-tools v2.0.14
 * tools utils
 * Copyright (c) 2026-12-11 Ezviz-OpenBiz
 * Released under the MIT License.
