@@ -1,0 +1,36 @@
+{
+  "name": "@ezuikit/utils-services",
+  "version": "0.1.0-beta.1",
+  "description": "service utils",
+  "main": "dist/index.js",
+  "umd": "dist/index.umd.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "player",
+    "services",
+    "ezuikit",
+    "ezviz",
+    "http"
+  ],
+  "author": "Ezviz-OpenBiz",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "@ezuikit/utils-tools": "^2.0.14",
+    "deepmerge": "^4.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ezviz-OpenBiz/EZUIKit-player-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ezviz-OpenBiz/EZUIKit-player-utils/issues"
+  },
+  "homepage": "https://github.com/Ezviz-OpenBiz/EZUIKit-player-utils#readme"
+}
