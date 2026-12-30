@@ -29,6 +29,15 @@ importers:
         specifier: ^2.0.5
         version: 2.0.7
 
+  packages/services:
+    dependencies:
+      '@ezuikit/utils-tools':
+        specifier: ^2.0.14
+        version: 2.0.14
+      deepmerge:
+        specifier: ^4.3.1
+        version: 4.3.1
+
   packages/tools: {}
 
 packages:
@@ -49,6 +58,9 @@ packages:
 
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
+
+  '@ezuikit/utils-tools@2.0.14':
+    resolution: {integrity: sha512-oyYXA5PtdLuSyttquLPdCVoD6LfYdkomeF24s4ZHiOdQ1er3JkGXADDsG6ti7G8LUGoofoXJoPSTK3/3NQqwDA==}
 
   '@ezuikit/utils-tools@2.0.7':
     resolution: {integrity: sha512-phxKRP17FunG0cwLLK951V18x96EzwO5XSfZ+FfI4jv8agbujV5HtY709lpXM0H5j4XC7pZryT70wjdRFASQgA==}
@@ -2142,6 +2154,8 @@ snapshots:
   '@emnapi/wasi-threads@1.2.3':
     dependencies:
       tslib: 2.8.1
+
+  '@ezuikit/utils-tools@2.0.14': {}
 
   '@ezuikit/utils-tools@2.0.7': {}
 
